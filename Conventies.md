@@ -8,9 +8,15 @@ We onderscheiden verschillende type repositories:
 
 ## Variabele namen
 
+Variabelen in de code, dataframes, kolommen in dataframes zoveel mogelijk in het Nederlands.
+
 dataframes starten met df.
 
 parameters (externe variabelen) starten met p.
+
+## Functienamen
+
+Functienamen in het Engels
 
 ## Best practices
 
