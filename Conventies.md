@@ -16,12 +16,12 @@ parameters (externe variabelen) starten met p.
 
 ## Functienamen
 
-Functienamen in het Engels
+Functienamen in het Engels. Argumenten expliciet doorgeven, zodat we onafhankelijk van de argument volgorde zijn.
+
+functie(arg1 = xxx, arg2 = yyy)
 
 ## Best practices
 
 We implemeteren functies met hun volledige pad naar de packages.
 
 Dus package::functie() bijvoorbeeld dplyr::select() of aihub::get_eenheden()
-
-Programmeren in het Engels, documenteren en variabele namen in het Nederlands
